@@ -1,4 +1,4 @@
-# La oferta, punto por punto · Ingeniero IA (UTP)
+# La oferta, punto por punto · Ingeniero IA
 
 Cada punto de la oferta explicado con una **analogía** y un **ejemplo ficticio**. Para todo el documento se usa una sola historia:
 
